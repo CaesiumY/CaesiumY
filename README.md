@@ -4,4 +4,4 @@
 [![blog](https://img.shields.io/badge/github-blog-000000?style=for-the-badge&logo=github&logoColor=white&link=https://caesiumy.dev)](https://caesiumy.dev)
 [![followers](https://img.shields.io/github/followers/caesiumy?style=for-the-badge&logo=github&link=https://github.com/CaesiumY)](https://github.com/CaesiumY)
 ---
-[![wakatime](https://wakatime.com/badge/user/3b78f42b-d932-4c9b-93ee-2784f15d9b5f.svg?style=for-the-badge)](https://wakatime.com/@3b78f42b-d932-4c9b-93ee-2784f15d9b5f)
+[![Tokscale Stats](https://tokscale.ai/api/embed/CaesiumY/svg?compact=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/CaesiumY)
